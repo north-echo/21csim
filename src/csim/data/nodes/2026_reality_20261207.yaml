@@ -1,0 +1,138 @@
+id: 2026_reality_20261207
+year_month: 2026-12
+title: 'Reality pulse: week of 2026-12-07'
+description: 'Week of 2026-11-30 to 12-07. A consolidation week on the two wars and
+  a sharp reversal of the prior week''s AI-market rebound. On Russia-Ukraine, the
+  headline Dec 2 Witkoff-Kushner meeting with Putin in Moscow (~5 hours) produced
+  NO breakthrough - Putin signaled Moscow could accept some elements of the trimmed
+  19-point framework but held firm on controlling the entire Donbas and barring Ukraine
+  from NATO, and fighting continued (Lavrov said Russia would not pause during talks).
+  The process nonetheless broadened and institutionalized: a Dec 4 virtual statement
+  backed four-party Ukraine-Russia-US-Europe talks and treated post-war security guarantees
+  as essential (a real gain for European participation), the EU advanced a Russia
+  sanctions-snapback mechanism and its own peace framework (Dec 6), working groups
+  formed on ceasefire monitoring/territory/guarantees, and Zelensky pressed for Article
+  5-level guarantees (Dec 7) while rejecting withdrawal from Donbas. This remains
+  a ''no war, no peace'' deadlock, so the strategic dimensions hold: nuclear_risk_level
+  stays 0.36 (sustained multilateral diplomacy and no new NATO-Russia airspace incident
+  pull down, offset by the failed Putin breakthrough, continued fighting and the re-hardened
+  Iran front), us_global_standing stays 0.54 (Europe''s re-inclusion in a four-party
+  format is a mild coordination positive, offset by the still-Russia-favorable plan
+  and bilateral US-Russia diplomacy), and russia_stability stays 0.19 (continued deep-strike
+  economic degradation offset by the diplomatic lifeline of a favorable framework,
+  no fresh discrete internal shock). The clearest mover was macro: last week''s ~5-6%
+  AI-led rebound reversed hard, with the S&P 500 giving back the whole week in Friday''s
+  (Dec 4) selloff to close ~7,297 (down ~3.5% on the week) as OpenAI''s annualized
+  revenue was reported running ~20% below its internal outlook, Oracle fell ~9.5%
+  to a three-plus-year low, Nvidia delayed its quarterly filing, bitcoin fell below
+  $50K, and AI-infrastructure stocks shed ~22% over the drawdown - compounded by a
+  genuinely weak November jobs report (payrolls -6,000 vs ~+90,000 expected, September/October
+  revised down a combined 78,000, unemployment ticking to 4.0% only because the labor
+  force shrank) and a Fed widely expected to hike 25bps into that weakness on Dec
+  9. Tightening financial conditions atop a contracting labor market and a hawkish
+  Fed is a real growth drag, so global_gdp_growth_modifier eases 1.00->0.99, fully
+  unwinding last week''s rebound tick; held to -0.01 because money rotated into gold/REITs/industrials
+  rather than panicking and the jobless-rate drop partly flattered a softening (not
+  collapsing) labor market. Sustained two-front combat (the hot Russia-Ukraine winter
+  grid/drone campaign plus lower-tempo Hormuz maritime attacks - the US disabled a
+  blockade-running tanker and the IRGC claimed five tankers hit by mines/explosions
+  this week) lifts cumulative conflict_deaths 1,573,000->1,576,000, a sub-tempo +3,000
+  reflecting the Gulf front''s continued low human toll. Held steady: middle_east_stability
+  stays 0.10 and supply_chain_resilience stays 0.41 - the 2026 Strait of Hormuz crisis
+  stayed in its stalled, re-hardened state (talks stalled, Trump called the truce
+  ''over,'' Iran held its seven conditions while offering to reopen within two days
+  if met, fresh tanker strikes, blockade intact) with no decisive single-week deterioration
+  or recovery and oil not the week''s dominant driver; food_security_index holds at
+  0.71 absent a fresh grain signal; latin_america_stability holds at 0.38 (no new
+  Venezuela escalation in-window after the January operation). No new node: the Dec
+  2 Putin meeting ended without a signed ceasefire (every Russia-Ukraine and Hormuz
+  thread remains a development within the existing 2022_russia_ukraine and 2026_hormuz_crisis
+  nodes; a consummated ceasefire would warrant one), and the AI-valuation drawdown
+  - though now a multi-week, fundamentals-touching repricing (OpenAI''s revenue stall,
+  not just multiples) - is still a correction that money rotated through rather than
+  a confirmed systemic financial crisis, so it is scored via the growth modifier and
+  would warrant an economic node only if it hardens into the ''AI bubble bursting.''
+  Watched but not scored: frontier-AI activity was incremental and commercial this
+  week (open-weight/efficiency releases - Amazon Ergo Dec 1, GLM-5.4 Dec 2, DeepSeek
+  V4.1 Flash Dec 3, Qwen4 Dec 4 - plus a reported six-week pretraining delay on Anthropic''s
+  next frontier model and the OpenAI revenue/Nvidia-filing news) after November''s
+  flagship wave already counted, so no ai_development_year_offset tick (if anything
+  the revenue stall and pretraining delay are deceleration signals) and global_cyber_damage_annual_b
+  holds at 10.0 absent an actual damage surge; and no major earthquake or climate
+  catastrophe landed in-window (a M6.8 southern Mexico quake on Nov 30 caused no deaths
+  or major damage), so no climate/disaster mover.'
+domain: economic
+confidence: HIGH
+distribution:
+  type: categorical
+  options:
+    reality_20261207: 1.0
+outcomes:
+  reality_20261207:
+    status: HISTORICAL
+    description: 'Week of 2026-11-30 to 12-07. A consolidation week on the two wars
+      and a sharp reversal of the prior week''s AI-market rebound. On Russia-Ukraine,
+      the headline Dec 2 Witkoff-Kushner meeting with Putin in Moscow (~5 hours) produced
+      NO breakthrough - Putin signaled Moscow could accept some elements of the trimmed
+      19-point framework but held firm on controlling the entire Donbas and barring
+      Ukraine from NATO, and fighting continued (Lavrov said Russia would not pause
+      during talks). The process nonetheless broadened and institutionalized: a Dec
+      4 virtual statement backed four-party Ukraine-Russia-US-Europe talks and treated
+      post-war security guarantees as essential (a real gain for European participation),
+      the EU advanced a Russia sanctions-snapback mechanism and its own peace framework
+      (Dec 6), working groups formed on ceasefire monitoring/territory/guarantees,
+      and Zelensky pressed for Article 5-level guarantees (Dec 7) while rejecting
+      withdrawal from Donbas. This remains a ''no war, no peace'' deadlock, so the
+      strategic dimensions hold: nuclear_risk_level stays 0.36 (sustained multilateral
+      diplomacy and no new NATO-Russia airspace incident pull down, offset by the
+      failed Putin breakthrough, continued fighting and the re-hardened Iran front),
+      us_global_standing stays 0.54 (Europe''s re-inclusion in a four-party format
+      is a mild coordination positive, offset by the still-Russia-favorable plan and
+      bilateral US-Russia diplomacy), and russia_stability stays 0.19 (continued deep-strike
+      economic degradation offset by the diplomatic lifeline of a favorable framework,
+      no fresh discrete internal shock). The clearest mover was macro: last week''s
+      ~5-6% AI-led rebound reversed hard, with the S&P 500 giving back the whole week
+      in Friday''s (Dec 4) selloff to close ~7,297 (down ~3.5% on the week) as OpenAI''s
+      annualized revenue was reported running ~20% below its internal outlook, Oracle
+      fell ~9.5% to a three-plus-year low, Nvidia delayed its quarterly filing, bitcoin
+      fell below $50K, and AI-infrastructure stocks shed ~22% over the drawdown -
+      compounded by a genuinely weak November jobs report (payrolls -6,000 vs ~+90,000
+      expected, September/October revised down a combined 78,000, unemployment ticking
+      to 4.0% only because the labor force shrank) and a Fed widely expected to hike
+      25bps into that weakness on Dec 9. Tightening financial conditions atop a contracting
+      labor market and a hawkish Fed is a real growth drag, so global_gdp_growth_modifier
+      eases 1.00->0.99, fully unwinding last week''s rebound tick; held to -0.01 because
+      money rotated into gold/REITs/industrials rather than panicking and the jobless-rate
+      drop partly flattered a softening (not collapsing) labor market. Sustained two-front
+      combat (the hot Russia-Ukraine winter grid/drone campaign plus lower-tempo Hormuz
+      maritime attacks - the US disabled a blockade-running tanker and the IRGC claimed
+      five tankers hit by mines/explosions this week) lifts cumulative conflict_deaths
+      1,573,000->1,576,000, a sub-tempo +3,000 reflecting the Gulf front''s continued
+      low human toll. Held steady: middle_east_stability stays 0.10 and supply_chain_resilience
+      stays 0.41 - the 2026 Strait of Hormuz crisis stayed in its stalled, re-hardened
+      state (talks stalled, Trump called the truce ''over,'' Iran held its seven conditions
+      while offering to reopen within two days if met, fresh tanker strikes, blockade
+      intact) with no decisive single-week deterioration or recovery and oil not the
+      week''s dominant driver; food_security_index holds at 0.71 absent a fresh grain
+      signal; latin_america_stability holds at 0.38 (no new Venezuela escalation in-window
+      after the January operation). No new node: the Dec 2 Putin meeting ended without
+      a signed ceasefire (every Russia-Ukraine and Hormuz thread remains a development
+      within the existing 2022_russia_ukraine and 2026_hormuz_crisis nodes; a consummated
+      ceasefire would warrant one), and the AI-valuation drawdown - though now a multi-week,
+      fundamentals-touching repricing (OpenAI''s revenue stall, not just multiples)
+      - is still a correction that money rotated through rather than a confirmed systemic
+      financial crisis, so it is scored via the growth modifier and would warrant
+      an economic node only if it hardens into the ''AI bubble bursting.'' Watched
+      but not scored: frontier-AI activity was incremental and commercial this week
+      (open-weight/efficiency releases - Amazon Ergo Dec 1, GLM-5.4 Dec 2, DeepSeek
+      V4.1 Flash Dec 3, Qwen4 Dec 4 - plus a reported six-week pretraining delay on
+      Anthropic''s next frontier model and the OpenAI revenue/Nvidia-filing news)
+      after November''s flagship wave already counted, so no ai_development_year_offset
+      tick (if anything the revenue stall and pretraining delay are deceleration signals)
+      and global_cyber_damage_annual_b holds at 10.0 absent an actual damage surge;
+      and no major earthquake or climate catastrophe landed in-window (a M6.8 southern
+      Mexico quake on Nov 30 caused no deaths or major damage), so no climate/disaster
+      mover.'
+    world_state_effects:
+      global_gdp_growth_modifier: '-0.01'
+      conflict_deaths: '+3000'
