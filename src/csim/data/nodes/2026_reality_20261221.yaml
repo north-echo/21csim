@@ -1,0 +1,141 @@
+id: 2026_reality_20261221
+year_month: 2026-12
+title: 'Reality pulse: week of 2026-12-21'
+description: 'Week of 2026-12-14 to 12-21. A consolidation week on both wars whose
+  clearest mover was a sharp market rebound. After the prior fortnight''s Fed-hike/AI-valuation
+  rout (the Dec 9 hike to 4.00-4.25% and a continued AI drawdown had pushed the growth
+  modifier to a stream-low 0.98), equities staged a V-shaped week: Monday-Tuesday
+  extended the selloff (S&P 500 to ~6,893 on Dec 16, its lowest close since April),
+  then a strong three-day rally into quadruple-witching Friday lifted the S&P +3.33%
+  on the week to 7,301.33 and the Nasdaq +5.51% to 24,888 - Wall Street''s best three-day
+  rally since April 2025, aided by chips ripping back and Anthropic''s addition to
+  the Nasdaq-100. That substantial unwinding of the financial-conditions/wealth drag
+  lifts global_gdp_growth_modifier 0.98->0.99, held to +0.01 because the S&P is still
+  ~6.6% below its Oct 6 record and the Fed stayed hawkish. Sustained two-front combat
+  - the Russia-Ukraine winter grid/drone campaign (151 drones overnight Dec 12-13,
+  continued Pokrovsk/Kostiantynivka fighting and strikes in occupied Luhansk) plus
+  the lower-tempo Hormuz maritime war - lifts cumulative conflict_deaths 1,579,000->1,582,000,
+  a sub-tempo +3,000 reflecting the Gulf front''s continued low human toll and the
+  holiday-truce lull approaching. Held steady: russia_stability stays 0.19 - the largest
+  prisoner swap of the war (3,404 POWs, 1,702 per side, executed Dec 16-17 at the
+  Ukraine-Belarus border with Witkoff/Kushner, Budanov and Russia''s envoy present)
+  and accelerating US-brokered diplomacy (immediate follow-up Abu Dhabi talks eyed,
+  teams working over the holidays, an EU/World Bank post-war recovery plan floated)
+  are a diplomatic lifeline for Moscow that roughly offsets continued deep-strike
+  economic degradation, with no fresh discrete internal shock. nuclear_risk_level
+  stays 0.36 - the Russia-Ukraine de-escalation (the consummated prisoner swap, the
+  agreed holiday truces for Dec 31-Jan 2 and Jan 6-8, institutionalizing four-party
+  talks, and no new NATO-Russia airspace incident) pulls the strategic-escalation
+  axis down, but is offset by early holiday-truce violation concerns (Kushner/Witkoff
+  held Dec 17 talks on violations before the truces even began), Secretary Rubio''s
+  standing judgment that Putin is ''not serious,'' Russia''s Kaliningrad buildup,
+  and a re-hardening Iran front (IRGC''s declared ''new phase of management'' of Hormuz
+  and fresh Iran-claimed tanker strikes) - no decisive single-week mover. middle_east_stability
+  stays 0.10 and supply_chain_resilience stays 0.42 - the 2026 Strait of Hormuz crisis
+  held in its stalled, re-hardened state: Iran''s IRGC claimed five tankers caught
+  fire Dec 14 and two more Dec 20 (the US rejected the mine claims) and declared tighter
+  control, but Brent held near four-month lows (~$84-85, up only marginally from last
+  week) as the market focused on a projected 2027 supply surplus and recovering Gulf
+  exports, so neither the attacks/rhetoric nor the oil/flow picture produced a decisive
+  single-week deterioration or recovery (transit data remained contradictory, ~1/day
+  per IMF PortWatch vs claims of flows near ~44% of normal). us_global_standing holds
+  at 0.54 (the still-Russia-favorable peace framework and intra-administration friction
+  are a continuation, not a fresh rupture); governance_model (0.49), us_institutional_trust
+  (0.26), food_security_index (0.71) and latin_america_stability (0.38) hold with
+  no fresh structural event in-window. No new node: there was no signed Russia-Ukraine
+  or US-Iran ceasefire (the holiday truces are limited pauses, not a comprehensive
+  settlement; the 19-point framework remains stalled on Donbas/NATO), no war start/end,
+  no strike on Iranian nuclear sites, no direct NATO-Russia war, and no systemic financial
+  crisis - the prisoner swap is a confidence-building measure within the ongoing 2022_russia_ukraine
+  war and the Hormuz fighting a development within the existing 2026_hormuz_crisis
+  node, consistent with this log''s node discipline; the market rebound is scored
+  via the growth modifier. Watched but not scored: frontier-AI releases stayed incremental
+  and productized (OpenAI''s GPT-Live-1.2 realtime voice/video on Dec 18, Google retiring
+  five-week-old Gemini Hydrogen for Gemini Helium on Dec 18, a Gemini security model,
+  and Anthropic''s reported pretraining delay to Jan 2027) after the autumn flagship
+  wave already counted, so no ai_development_year_offset tick and global_cyber_damage_annual_b
+  holds at 10.0 absent an actual damage surge; Congress overriding Trump''s Epstein-files
+  veto, a US-China spat over a misquoted Trump Taiwan remark (US says policy unchanged),
+  the Connected Vehicle Security Act, Venezuela''s pardon of 1,000+ political prisoners,
+  and Trump''s plan to meet Kim Jong-un in 2027 are politically notable but not clean
+  structural movers at meaningful magnitude this week; and the Gansu, China earthquake
+  (Dec 14, ~61-62 dead) and Ecuador''s El Nino-linked Manabi floods (Dec 18, ~12 dead,
+  national emergency) were regionally acute but, like prior regional quakes and floods
+  in this stream, map to no clean global structural dimension at meaningful magnitude.'
+domain: economic
+confidence: HIGH
+distribution:
+  type: categorical
+  options:
+    reality_20261221: 1.0
+outcomes:
+  reality_20261221:
+    status: HISTORICAL
+    description: 'Week of 2026-12-14 to 12-21. A consolidation week on both wars whose
+      clearest mover was a sharp market rebound. After the prior fortnight''s Fed-hike/AI-valuation
+      rout (the Dec 9 hike to 4.00-4.25% and a continued AI drawdown had pushed the
+      growth modifier to a stream-low 0.98), equities staged a V-shaped week: Monday-Tuesday
+      extended the selloff (S&P 500 to ~6,893 on Dec 16, its lowest close since April),
+      then a strong three-day rally into quadruple-witching Friday lifted the S&P
+      +3.33% on the week to 7,301.33 and the Nasdaq +5.51% to 24,888 - Wall Street''s
+      best three-day rally since April 2025, aided by chips ripping back and Anthropic''s
+      addition to the Nasdaq-100. That substantial unwinding of the financial-conditions/wealth
+      drag lifts global_gdp_growth_modifier 0.98->0.99, held to +0.01 because the
+      S&P is still ~6.6% below its Oct 6 record and the Fed stayed hawkish. Sustained
+      two-front combat - the Russia-Ukraine winter grid/drone campaign (151 drones
+      overnight Dec 12-13, continued Pokrovsk/Kostiantynivka fighting and strikes
+      in occupied Luhansk) plus the lower-tempo Hormuz maritime war - lifts cumulative
+      conflict_deaths 1,579,000->1,582,000, a sub-tempo +3,000 reflecting the Gulf
+      front''s continued low human toll and the holiday-truce lull approaching. Held
+      steady: russia_stability stays 0.19 - the largest prisoner swap of the war (3,404
+      POWs, 1,702 per side, executed Dec 16-17 at the Ukraine-Belarus border with
+      Witkoff/Kushner, Budanov and Russia''s envoy present) and accelerating US-brokered
+      diplomacy (immediate follow-up Abu Dhabi talks eyed, teams working over the
+      holidays, an EU/World Bank post-war recovery plan floated) are a diplomatic
+      lifeline for Moscow that roughly offsets continued deep-strike economic degradation,
+      with no fresh discrete internal shock. nuclear_risk_level stays 0.36 - the Russia-Ukraine
+      de-escalation (the consummated prisoner swap, the agreed holiday truces for
+      Dec 31-Jan 2 and Jan 6-8, institutionalizing four-party talks, and no new NATO-Russia
+      airspace incident) pulls the strategic-escalation axis down, but is offset by
+      early holiday-truce violation concerns (Kushner/Witkoff held Dec 17 talks on
+      violations before the truces even began), Secretary Rubio''s standing judgment
+      that Putin is ''not serious,'' Russia''s Kaliningrad buildup, and a re-hardening
+      Iran front (IRGC''s declared ''new phase of management'' of Hormuz and fresh
+      Iran-claimed tanker strikes) - no decisive single-week mover. middle_east_stability
+      stays 0.10 and supply_chain_resilience stays 0.42 - the 2026 Strait of Hormuz
+      crisis held in its stalled, re-hardened state: Iran''s IRGC claimed five tankers
+      caught fire Dec 14 and two more Dec 20 (the US rejected the mine claims) and
+      declared tighter control, but Brent held near four-month lows (~$84-85, up only
+      marginally from last week) as the market focused on a projected 2027 supply
+      surplus and recovering Gulf exports, so neither the attacks/rhetoric nor the
+      oil/flow picture produced a decisive single-week deterioration or recovery (transit
+      data remained contradictory, ~1/day per IMF PortWatch vs claims of flows near
+      ~44% of normal). us_global_standing holds at 0.54 (the still-Russia-favorable
+      peace framework and intra-administration friction are a continuation, not a
+      fresh rupture); governance_model (0.49), us_institutional_trust (0.26), food_security_index
+      (0.71) and latin_america_stability (0.38) hold with no fresh structural event
+      in-window. No new node: there was no signed Russia-Ukraine or US-Iran ceasefire
+      (the holiday truces are limited pauses, not a comprehensive settlement; the
+      19-point framework remains stalled on Donbas/NATO), no war start/end, no strike
+      on Iranian nuclear sites, no direct NATO-Russia war, and no systemic financial
+      crisis - the prisoner swap is a confidence-building measure within the ongoing
+      2022_russia_ukraine war and the Hormuz fighting a development within the existing
+      2026_hormuz_crisis node, consistent with this log''s node discipline; the market
+      rebound is scored via the growth modifier. Watched but not scored: frontier-AI
+      releases stayed incremental and productized (OpenAI''s GPT-Live-1.2 realtime
+      voice/video on Dec 18, Google retiring five-week-old Gemini Hydrogen for Gemini
+      Helium on Dec 18, a Gemini security model, and Anthropic''s reported pretraining
+      delay to Jan 2027) after the autumn flagship wave already counted, so no ai_development_year_offset
+      tick and global_cyber_damage_annual_b holds at 10.0 absent an actual damage
+      surge; Congress overriding Trump''s Epstein-files veto, a US-China spat over
+      a misquoted Trump Taiwan remark (US says policy unchanged), the Connected Vehicle
+      Security Act, Venezuela''s pardon of 1,000+ political prisoners, and Trump''s
+      plan to meet Kim Jong-un in 2027 are politically notable but not clean structural
+      movers at meaningful magnitude this week; and the Gansu, China earthquake (Dec
+      14, ~61-62 dead) and Ecuador''s El Nino-linked Manabi floods (Dec 18, ~12 dead,
+      national emergency) were regionally acute but, like prior regional quakes and
+      floods in this stream, map to no clean global structural dimension at meaningful
+      magnitude.'
+    world_state_effects:
+      global_gdp_growth_modifier: '+0.01'
+      conflict_deaths: '+3000'
