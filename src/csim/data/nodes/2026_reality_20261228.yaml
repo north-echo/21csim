@@ -1,0 +1,168 @@
+id: 2026_reality_20261228
+year_month: 2026-12
+title: 'Reality pulse: week of 2026-12-28'
+description: 'Week of 2026-12-21 to 12-28. A holiday-thin week whose biggest NEW development
+  - a US-China trade-war escalation - was prospective rather than consummated, so
+  the net dimension impact is small. (1) Russia-Ukraine: a Trump-brokered 48-hour
+  Christmas ceasefire took effect late Dec 23, but both sides immediately accused
+  each other of thousands of violations (Russia''s MoD claimed 3,210+ Ukrainian breaches
+  in 24h; Ukraine''s General Staff claimed 7,383 Russian breaches), it expired at
+  midnight Dec 26 with strikes resuming at once (1 killed, 13 wounded in Kyiv), and
+  the Kremlin rebuffed Zelenskyy''s bid to extend the truce to Jan 7-8 while France/Germany/Italy/Poland/UK
+  + EU pressed for an uninterrupted ceasefire to Jan 8; further limited truces remain
+  scheduled for Dec 31-Jan 2 and Jan 6-8, with EUCOM monitoring. Because the agreed
+  holiday truces were already priced into the strategic axis last week, the actual
+  (violated, expired) Christmas pause nets to a wash: nuclear_risk_level holds 0.36
+  (the brief pause and continued four-party diplomacy pull down, offset by the immediate
+  violations, the rejected extension and no fresh de-escalation), and russia_stability
+  holds 0.19 (the diplomatic lifeline of continued talks and last week''s prisoner-swap
+  momentum roughly offset continued deep-strike economic degradation, no fresh discrete
+  internal shock). (2) The 2026 Strait of Hormuz / Iran war widened geographically
+  even as oil stayed contained: Iran ''stepped up'' attacks on shipping in and around
+  the Gulf as the year closed, spreading beyond Hormuz to Oman, Basra (Iraqi media),
+  Jubail (Dec 27) and the Fujairah hub, the IRGC declared a ''new phase'' of control
+  and claimed fresh mine strikes (3-4 tankers Dec 24-25, unverified; US/CENTCOM rejected
+  the mine claims as ''hollow''), and Iran''s SNSC secretary said measures had begun
+  to break the US naval blockade. Separately, Israel killed Hezbollah''s military
+  chief of staff Mohammad Ali Sharaf near Beirut (Dec 26), a fresh Lebanon-front escalation.
+  These regional-instability deteriorations - a maritime war widening to multiple
+  new hubs plus a high-profile Israeli strike reigniting the Lebanon front - drive
+  middle_east_stability 0.10->0.09 (kept to -0.01 because the dimension is already
+  deep in crisis, there were no new US kinetic strikes on Iran this week, and Reuters
+  reported Gulf exports had nearly recovered toward pre-war levels by Dec 24). supply_chain_resilience
+  holds at 0.42: the Gulf-flow recovery (a genuine positive) is offset by the attacks
+  widening to new hubs and by a brand-new structural supply-chain threat from the
+  US-China trade confrontation (see below), with Brent roughly flat near a four-month
+  low (~$90.80 Feb contract, +0.9% on a holiday-shortened week). (3) The week''s single
+  biggest NEW structural story was a US-China trade-war escalation: the Export Controls
+  Modernization Act of 2026 passed Congress (House 331-0, Senate by unanimous consent)
+  and is set to become law ~Jan 1 without Trump''s signature after he declined to
+  sign or veto it, tightening AI-chip export controls; Trump warned it ''does serious
+  damage to our relationship with China'' and ''could likely cause a large-scale trade
+  war,'' China''s Commerce Ministry threatened ''resolute countermeasures'' and (per
+  Reuters, Dec 23) is weighing a sweeping - possibly total - rare-earth export ban
+  including control of foreign-made chipmaking equipment containing Chinese rare earths,
+  and China ended its US agricultural-purchase pledge. This is scored as an offsetting
+  counterweight rather than a dimension mover because it is prospective (the law takes
+  effect in the next window and China''s retaliation is only ''weighed,'' not enacted):
+  global_gdp_growth_modifier holds at 0.99 - a second straight strong but holiday-thin
+  equity week (S&P 500 +1.78% to 7,430.93, its highest close since Nov 13; Dow +1.95%;
+  Nasdaq +1.20%; VIX 17.4->14.8) substantially unwound the Fed-hike/AI-drawdown trough,
+  but the gain was low-conviction and masked a 4.4% weekly drop in chip stocks on
+  the export bill plus the fresh trade-war overhang, so the easing financial conditions
+  and the emerging trade shock net to no decisive single-week mover. (4) Sustained
+  two-front combat lifts cumulative conflict_deaths 1,582,000->1,585,000, a sub-tempo
+  +3,000 reflecting the 48-hour Christmas-truce lull offset by heavy bracketing Russia-Ukraine
+  strikes, the Hezbollah-commander killing, and the lower-human-toll Gulf maritime
+  war. No new node: the Christmas truce is a limited, violated, expired pause - not
+  a signed comprehensive ceasefire (the 19-point framework remains stalled on Donbas/NATO)
+  - and the US-China trade measures are a passed-but-not-yet-effective law plus threatened
+  (not enacted) retaliation, so both remain developments within existing threads (2022_russia_ukraine,
+  2026_hormuz_crisis) consistent with this log''s node discipline; a consummated Russia-Ukraine
+  or US-Iran ceasefire, or an actual sweeping Chinese rare-earth ban / full-blown
+  US-China trade war, would each warrant a node next window. Watched but not scored:
+  frontier-AI releases stayed incremental and productized (Anthropic Claude Opus 5.6
+  and Sonnet 5.6 on Dec 21, Google Gemini Helium efficiency model Dec 18, OpenAI''s
+  partner-only GPT-6.2 Cyber / GPT-Ada early-access preview) after the autumn flagship
+  wave already counted, so no ai_development_year_offset tick and global_cyber_damage_annual_b
+  holds at 10.0 absent an actual damage surge; the India-EU free-trade agreement signing
+  is geopolitically notable but single-sourced and prospective (FTAs take years to
+  ratify/implement), not a clean single-week structural mover on india_power_index
+  or eu_cohesion; and a Pakistan funeral suicide bombing (~27 dead), a northwestern-China
+  earthquake (~61 dead, likely the Dec 14 Gansu quake re-reported), the ongoing DRC
+  Ebola PHEIC (reported 7,000+ deaths, figures inconsistent), a disruptive US East
+  Coast winter storm, and Serbia''s presidential vote were regionally/sectorally acute
+  but map to no clean global structural dimension at meaningful magnitude this week
+  - food_security_index (0.71), latin_america_stability (0.38), governance_model (0.49)
+  and us_institutional_trust (0.26) all hold absent a fresh structural event in-window.'
+domain: geopolitical
+confidence: HIGH
+distribution:
+  type: categorical
+  options:
+    reality_20261228: 1.0
+outcomes:
+  reality_20261228:
+    status: HISTORICAL
+    description: 'Week of 2026-12-21 to 12-28. A holiday-thin week whose biggest NEW
+      development - a US-China trade-war escalation - was prospective rather than
+      consummated, so the net dimension impact is small. (1) Russia-Ukraine: a Trump-brokered
+      48-hour Christmas ceasefire took effect late Dec 23, but both sides immediately
+      accused each other of thousands of violations (Russia''s MoD claimed 3,210+
+      Ukrainian breaches in 24h; Ukraine''s General Staff claimed 7,383 Russian breaches),
+      it expired at midnight Dec 26 with strikes resuming at once (1 killed, 13 wounded
+      in Kyiv), and the Kremlin rebuffed Zelenskyy''s bid to extend the truce to Jan
+      7-8 while France/Germany/Italy/Poland/UK + EU pressed for an uninterrupted ceasefire
+      to Jan 8; further limited truces remain scheduled for Dec 31-Jan 2 and Jan 6-8,
+      with EUCOM monitoring. Because the agreed holiday truces were already priced
+      into the strategic axis last week, the actual (violated, expired) Christmas
+      pause nets to a wash: nuclear_risk_level holds 0.36 (the brief pause and continued
+      four-party diplomacy pull down, offset by the immediate violations, the rejected
+      extension and no fresh de-escalation), and russia_stability holds 0.19 (the
+      diplomatic lifeline of continued talks and last week''s prisoner-swap momentum
+      roughly offset continued deep-strike economic degradation, no fresh discrete
+      internal shock). (2) The 2026 Strait of Hormuz / Iran war widened geographically
+      even as oil stayed contained: Iran ''stepped up'' attacks on shipping in and
+      around the Gulf as the year closed, spreading beyond Hormuz to Oman, Basra (Iraqi
+      media), Jubail (Dec 27) and the Fujairah hub, the IRGC declared a ''new phase''
+      of control and claimed fresh mine strikes (3-4 tankers Dec 24-25, unverified;
+      US/CENTCOM rejected the mine claims as ''hollow''), and Iran''s SNSC secretary
+      said measures had begun to break the US naval blockade. Separately, Israel killed
+      Hezbollah''s military chief of staff Mohammad Ali Sharaf near Beirut (Dec 26),
+      a fresh Lebanon-front escalation. These regional-instability deteriorations
+      - a maritime war widening to multiple new hubs plus a high-profile Israeli strike
+      reigniting the Lebanon front - drive middle_east_stability 0.10->0.09 (kept
+      to -0.01 because the dimension is already deep in crisis, there were no new
+      US kinetic strikes on Iran this week, and Reuters reported Gulf exports had
+      nearly recovered toward pre-war levels by Dec 24). supply_chain_resilience holds
+      at 0.42: the Gulf-flow recovery (a genuine positive) is offset by the attacks
+      widening to new hubs and by a brand-new structural supply-chain threat from
+      the US-China trade confrontation (see below), with Brent roughly flat near a
+      four-month low (~$90.80 Feb contract, +0.9% on a holiday-shortened week). (3)
+      The week''s single biggest NEW structural story was a US-China trade-war escalation:
+      the Export Controls Modernization Act of 2026 passed Congress (House 331-0,
+      Senate by unanimous consent) and is set to become law ~Jan 1 without Trump''s
+      signature after he declined to sign or veto it, tightening AI-chip export controls;
+      Trump warned it ''does serious damage to our relationship with China'' and ''could
+      likely cause a large-scale trade war,'' China''s Commerce Ministry threatened
+      ''resolute countermeasures'' and (per Reuters, Dec 23) is weighing a sweeping
+      - possibly total - rare-earth export ban including control of foreign-made chipmaking
+      equipment containing Chinese rare earths, and China ended its US agricultural-purchase
+      pledge. This is scored as an offsetting counterweight rather than a dimension
+      mover because it is prospective (the law takes effect in the next window and
+      China''s retaliation is only ''weighed,'' not enacted): global_gdp_growth_modifier
+      holds at 0.99 - a second straight strong but holiday-thin equity week (S&P 500
+      +1.78% to 7,430.93, its highest close since Nov 13; Dow +1.95%; Nasdaq +1.20%;
+      VIX 17.4->14.8) substantially unwound the Fed-hike/AI-drawdown trough, but the
+      gain was low-conviction and masked a 4.4% weekly drop in chip stocks on the
+      export bill plus the fresh trade-war overhang, so the easing financial conditions
+      and the emerging trade shock net to no decisive single-week mover. (4) Sustained
+      two-front combat lifts cumulative conflict_deaths 1,582,000->1,585,000, a sub-tempo
+      +3,000 reflecting the 48-hour Christmas-truce lull offset by heavy bracketing
+      Russia-Ukraine strikes, the Hezbollah-commander killing, and the lower-human-toll
+      Gulf maritime war. No new node: the Christmas truce is a limited, violated,
+      expired pause - not a signed comprehensive ceasefire (the 19-point framework
+      remains stalled on Donbas/NATO) - and the US-China trade measures are a passed-but-not-yet-effective
+      law plus threatened (not enacted) retaliation, so both remain developments within
+      existing threads (2022_russia_ukraine, 2026_hormuz_crisis) consistent with this
+      log''s node discipline; a consummated Russia-Ukraine or US-Iran ceasefire, or
+      an actual sweeping Chinese rare-earth ban / full-blown US-China trade war, would
+      each warrant a node next window. Watched but not scored: frontier-AI releases
+      stayed incremental and productized (Anthropic Claude Opus 5.6 and Sonnet 5.6
+      on Dec 21, Google Gemini Helium efficiency model Dec 18, OpenAI''s partner-only
+      GPT-6.2 Cyber / GPT-Ada early-access preview) after the autumn flagship wave
+      already counted, so no ai_development_year_offset tick and global_cyber_damage_annual_b
+      holds at 10.0 absent an actual damage surge; the India-EU free-trade agreement
+      signing is geopolitically notable but single-sourced and prospective (FTAs take
+      years to ratify/implement), not a clean single-week structural mover on india_power_index
+      or eu_cohesion; and a Pakistan funeral suicide bombing (~27 dead), a northwestern-China
+      earthquake (~61 dead, likely the Dec 14 Gansu quake re-reported), the ongoing
+      DRC Ebola PHEIC (reported 7,000+ deaths, figures inconsistent), a disruptive
+      US East Coast winter storm, and Serbia''s presidential vote were regionally/sectorally
+      acute but map to no clean global structural dimension at meaningful magnitude
+      this week - food_security_index (0.71), latin_america_stability (0.38), governance_model
+      (0.49) and us_institutional_trust (0.26) all hold absent a fresh structural
+      event in-window.'
+    world_state_effects:
+      middle_east_stability: '-0.01'
+      conflict_deaths: '+3000'
